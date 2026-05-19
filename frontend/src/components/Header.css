@@ -1,0 +1,67 @@
+.header {
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  border-bottom: 1px solid var(--border);
+  background: rgba(10,10,15,0.85);
+  backdrop-filter: blur(12px);
+  position: relative;
+  z-index: 10;
+  flex-shrink: 0;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.brand-name {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: -0.4px;
+  color: #EEEEFF;
+  line-height: 1.1;
+}
+
+.brand-accent {
+  color: #6EE7B7;
+}
+
+.brand-tagline {
+  font-size: 10px;
+  color: var(--text-3);
+  letter-spacing: 0.4px;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.header-badge {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 14px;
+  background: rgba(110,231,183,0.07);
+  border: 1px solid rgba(110,231,183,0.18);
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #6EE7B7;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.badge-dot {
+  width: 6px;
+  height: 6px;
+  background: #6EE7B7;
+  border-radius: 50%;
+  animation: pulse 2s ease-in-out infinite;
+}
